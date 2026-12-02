@@ -1,0 +1,26 @@
+# Python Virtual Environment & Cache
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Node / React Dependencies & Build Output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# Environment Variables (Secrets)
+.env
+.env.local
+backend/.env
+frontend/.env
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
