@@ -11,7 +11,7 @@ import {
   Legend,
 } from "recharts";
 
-const API_BASE = "https://ndustrial-equipment-failure-prediction.onrender.com/";
+const API_BASE = "https://ndustrial-equipment-failure-prediction.onrender.com";
 
 function App() {
   // User Input Form State
